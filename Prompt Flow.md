@@ -1,4 +1,4 @@
-# Promp Flow
+# Prompt Flow
 
 Lets define our prompt flow in this page.
 
@@ -7,5 +7,6 @@ Lets define our prompt flow in this page.
 3. What is your git repository? (GitHub Repository)
 4. What is your name? (Author)
 5. What is your email? (Author Email)
-6. Choose template system ('hbs', 'ear', 'vue')
-7. ...
+6. Choose template system ('hbs', 'ear', 'vue', 'none')
+7. Would you like to use TextutePackager for this project?
+8. Will this project include sounds?
