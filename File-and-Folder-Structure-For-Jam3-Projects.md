@@ -9,7 +9,10 @@ GruntFile.js
 package.json
 
 /lib
-	framework.js // setting up bigwheel
+
+    /framework/
+	   index.js // setting up bigwheel
+       routes.js // required by /framework/index.js defines routes
     
 	/model/
 		index.js // this will export an object with model objects that
