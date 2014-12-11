@@ -1,6 +1,5 @@
 ```
 .gitignore
-.yojam3rc // settings for creating jam3
 .yorc
 .editorconfig
 
