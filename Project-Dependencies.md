@@ -10,3 +10,12 @@
 ### Canvas Based Project
 
 * ...
+
+### General Dependencies
+
+* bigwheel
+* lodash
+* watchjs
+* howler
+* promise
+* signals
